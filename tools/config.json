@@ -1,0 +1,33 @@
+{
+ "n": 4846,
+ "name": "Thrift & Vintage Hunting Organizer",
+ "function": "thrift & vintage hunting organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ffd166",
+ "layout": "loom",
+ "port": 48460,
+ "defaults": [
+  34.0,
+  8.5,
+  2.0,
+  10.0
+ ],
+ "result": [
+  25.5,
+  2.55,
+  28.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (thrift finds)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"50\" cy=\"50\" r=\"26\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"6\"/><path d=\"M68 68 L94 94\" stroke=\"#ffd166\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M38 50 h24 M50 38 v24\" stroke=\"#ffd166\" stroke-width=\"4\"/></svg>"
+}
